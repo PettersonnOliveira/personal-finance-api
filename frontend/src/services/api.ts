@@ -17,8 +17,8 @@ declare global {
 }
 
 // URL pública do backend no Render — ajuste se o nome do serviço for diferente.
-const RENDER_API_URL = 'https://personal-finance-api.onrender.com';
-const RENDER_HOST = 'personal-finance-api.onrender.com';
+const RENDER_API_URL = 'https://personal-finance-api-k1xu.onrender.com';
+const RENDER_HOST = 'personal-finance-api-k1xu.onrender.com';
 
 function resolveApiBaseUrl(): string {
   const envUrl = (import.meta.env.VITE_API_URL as string | undefined)?.replace(/\/$/, '');
