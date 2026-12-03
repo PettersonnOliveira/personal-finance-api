@@ -35,4 +35,5 @@ build/
 ### Frontend ###
 frontend/node_modules/
 frontend/.vite/
+frontend/dist/
 *.tsbuildinfo
