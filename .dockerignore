@@ -9,3 +9,5 @@ mvnw
 mvnw.cmd
 Dockerfile
 .dockerignore
+frontend/node_modules
+frontend/.vite
